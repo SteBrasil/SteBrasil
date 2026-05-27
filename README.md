@@ -1,4 +1,4 @@
-# Olá, eu sou o [Stefany Vitória Souza Brasileiro]! 👋
+# Olá, eu sou o [Stefany Vitória Souza Brasileiro]! 🌊⋆｡𖦹 °.🐚⋆❀˖°🫧
 
 ## 🚀 Sobre Mim
 Sou estudante do curso **Técnico em Informática para Internet** e estou focado no desenvolvimento Web. Atualmente, tenho um domínio sólido da base do **JavaScript**, criando aplicações dinâmicas e estruturadas, e estou expandindo meus horizontes para o ecossistema fullstack.
@@ -7,7 +7,6 @@ Sou estudante do curso **Técnico em Informática para Internet** e estou focado
 - 💻 Atualmente focado em aprofundar em [insira aqui: ex: Node.js, React, ou TypeScript].
 - ⚡ Curiosidade: Adoro resolver problemas de lógica e otimizar funções no JS.
 
----
 
 ## 🛠️ Tecnologias e Ferramentas
 
